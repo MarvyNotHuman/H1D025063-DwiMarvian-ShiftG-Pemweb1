@@ -9,24 +9,24 @@
     <h2>Form Tugas HTML</h2>
     <form>
         <label for="input1">Input 1:</label>
-        <input type="text" id="input1" name="input1" value="Nilai Tetap" readonly style="margin: 3px;">
-        <br>
+        <input type="text" id="input1" name="input1" value="Nilai Tetap" readonly>
+        <br><br>
 
         <label for="input2">Input 2:</label>
-        <input type="text" id="input2" name="input2" maxlength="5" style="margin: 3px;">
-        <br>
+        <input type="text" id="input2" name="input2" maxlength="5">
+        <br><br>
 
         <label for="input3">Input 3:</label>
-        <input type="text" id="input3" name="input3" disabled style="margin: 3px;">
-        <br>
+        <input type="text" id="input3" name="input3" disabled value="Tidak Bisa Diubah">
+        <br><br>
 
         <label for="input4">Input 4:</label>
-        <input type="text" id="input4" name="input4" required style="margin: 3px;">
-        <br>
+        <input type="text" id="input4" name="input4" required>
+        <br><br>
 
         <label for="input5">NIM: </label>
         <input type="text" id="input5" name="input5" maxlength="9" minlength="9" pattern="[A-Za-z0-9]{9}"
-            oninput="this.value = this.value.replace(/[^A-Za-z0-9]/g, '').toUpperCase();" required style="margin: 3px;">
+            oninput="this.value = this.value.replace(/[^A-Za-z0-9]/g, '').toUpperCase();" required>
         <br><br>
 
         <input type="submit" value="Submit">
