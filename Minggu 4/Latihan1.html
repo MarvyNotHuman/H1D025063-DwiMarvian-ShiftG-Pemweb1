@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Validasi Form</title>
+
+    <script>
+        function validasi() {
+            let nama = document.getElementById("nama").value;
+            let email = document.getElementById("email").value;
+            let komentar = document.getElementById("komentar").value;
+
+            if (nama == "" || email == "" || komentar == "") {
+                alert("Semua field harus diisi!");
+                return false;
+            }
+
+            let polaNama = /^[A-Za-z ]+$/;
+
+            if (!polaNama.test(nama)) {
+                alert("Nama hanya boleh berisi huruf dan spasi!");
+                return false;
+            }
+
+            alert("Data berhasil disimpan!");
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>Form Data</h2>
+
+    <form onsubmit="return validasi()">
+
+        <table>
+            <tr>
+                <td>Nama</td>
+                <td>:</td>
+                <td><input type="text" id="nama" size="32"></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td>:</td>
+                <td><input type="text" id="email" size="32"></td>
+            </tr>
+
+            <tr>
+                <td style="vertical-align: middle;">Komentar</td>
+                <td>:</td>
+                <td>
+                    <textarea id="komentar" rows="5" cols="40"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <input type="submit" value="Simpan">
+                </td>
+            </tr>
+        </table>
+
+    </form>
+
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Kalkulator Sederhana</title>
+
+    <script>
+        function hitung() {
+            let angka1 = Number(document.getElementById("angka1").value);
+            let angka2 = Number(document.getElementById("angka2").value);
+            let operasi = document.getElementById("operasi").value;
+
+            let hasil;
+
+            if (operasi == "tambah") {
+                hasil = angka1 + angka2;
+            }
+            else if (operasi == "kurang") {
+                hasil = angka1 - angka2;
+            }
+            else if (operasi == "kali") {
+                hasil = angka1 * angka2;
+            }
+            else if (operasi == "bagi") {
+                if (angka2 != 0) {
+                    hasil = angka1 / angka2;
+                } else {
+                    hasil = "Tidak dapat dibagi dengan 0";
+                }
+            }
+
+            document.getElementById("hasil").innerHTML =
+                "<h3>Hasil Perhitungan</h3>" +
+                "Hasil: " + hasil;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>Kalkulator Sederhana</h2>
+
+    <label>Angka 1:</label>
+    <input type="number" id="angka1">
+    <br><br>
+
+    <label>Angka 2:</label>
+    <input type="number" id="angka2">
+    <br><br>
+
+    <label>Operasi:</label>
+    <select id="operasi">
+        <option value="tambah">Penjumlahan (+)</option>
+        <option value="kurang">Pengurangan (-)</option>
+        <option value="kali">Perkalian (×)</option>
+        <option value="bagi">Pembagian (÷)</option>
+    </select>
+    <br><br>
+
+    <button onclick="hitung()">Hitung</button>
+
+    <div id="hasil"></div>
+
+</body>
+
+</html>
