@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<html>
+
+<head>
+    <title>Kalkulator Sederhana</title>
+</head>
+
+<body>
+    <h2>Kalkulator Sederhana</h2>
+    <form action="kalkulator.php" method="post">
+        <label>Angka 1:</label>
+        <input type="number" name="angka1" required>
+        <br><br>
+
+        <label>Angka 2:</label>
+        <input type="number" name="angka2" required>
+        <br><br>
+
+        <label>Operasi:</label>
+        <select name="operasi">
+            <option value="tambah">Penjumlahan (+)</option>
+            <option value="kurang">Pengurangan (-)</option>
+            <option value="kali">Perkalian (×)</option>
+            <option value="bagi">Pembagian (÷)</option>
+        </select>
+        <br><br>
+        <button type="submit">Hitung</button>
+    </form>
+
+</body>
+
+</html>
