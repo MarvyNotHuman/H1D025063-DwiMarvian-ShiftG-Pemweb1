@@ -30,7 +30,7 @@ if (isset($_GET["edit"])) {
 $data = mysqli_query($koneksi, "SELECT * FROM barang ORDER BY id");
 ?>
 <h1>Data Barang</h1>
-<a href="index.php">Kembali ke Dashboard</a>
+<button><a href="index.php" style="color: black;  text-decoration: none;">Kembali ke Dashboard</a></button>
 
 <h3>Tambah / Edit Barang</h3>
 <form method="post">
@@ -50,7 +50,7 @@ $data = mysqli_query($koneksi, "SELECT * FROM barang ORDER BY id");
     <td><?php echo htmlspecialchars($row["nama"]); ?></td><td><?php echo htmlspecialchars($row["harga"]); ?></td>
     <td>
         <a href="barang.php?edit=<?php echo $row["id"]; ?>">Edit</a> |
-        <a href="barang.php?hapus=<?php echo $row["id"]; ?>" onclick="return confirm('Hapus data?')">Hapus</a>
+        <a href="barang.php?hapus=<?php echo $row["id"]; ?>">Hapus</a>
     </td>
 </tr>
 <?php } ?>

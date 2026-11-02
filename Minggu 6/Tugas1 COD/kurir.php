@@ -30,14 +30,14 @@ if (isset($_GET["edit"])) {
 $data = mysqli_query($koneksi, "SELECT * FROM kurir ORDER BY id");
 ?>
 <h1>Data Kurir</h1>
-<a href="index.php">Kembali ke Dashboard</a>
+<button><a href="index.php" style="color: black; text-decoration: none;">Kembali ke Dashboard</a></button>
 
 <h3>Tambah / Edit Kurir</h3>
 <form method="post">
     <input type="hidden" name="edit_id" value="<?php echo $edit["id"] ?? ""; ?>">
     <p>ID<br><input type="number" name="id" value="<?php echo $edit["id"] ?? ""; ?>" required></p>
     <p>Nama Kurir<br><input type="text" name="nama" value="<?php echo htmlspecialchars($edit["nama"] ?? ""); ?>" required></p>
-    <p>Nomor HP<br><input type="text" name="nomor_hp" value="<?php echo htmlspecialchars($edit["nomor_hp"] ?? ""); ?>" required></p>
+    <p>Nomor HP<br><input type="number" name="nomor_hp" value="<?php echo htmlspecialchars($edit["nomor_hp"] ?? ""); ?>" required></p>
     <button name="simpan">Simpan</button>
 </form>
 
@@ -50,7 +50,7 @@ $data = mysqli_query($koneksi, "SELECT * FROM kurir ORDER BY id");
     <td><?php echo htmlspecialchars($row["nama"]); ?></td><td><?php echo htmlspecialchars($row["nomor_hp"]); ?></td>
     <td>
         <a href="kurir.php?edit=<?php echo $row["id"]; ?>">Edit</a> |
-        <a href="kurir.php?hapus=<?php echo $row["id"]; ?>" onclick="return confirm('Hapus data?')">Hapus</a>
+        <a href="kurir.php?hapus=<?php echo $row["id"]; ?>">Hapus</a>
     </td>
 </tr>
 <?php } ?>
