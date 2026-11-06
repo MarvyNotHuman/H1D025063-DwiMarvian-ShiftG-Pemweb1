@@ -39,7 +39,6 @@ function validasi_post($judul, $konten) {
     if ($konten === "") return "Konten tidak boleh kosong.";
     if (mb_strlen($konten) > 1000) return "Konten maksimal 1000 karakter.";
 
-    // Minimal 2 paragraf (dipisahkan Enter / baris baru)
     $paragraf = pecah_paragraf($konten);
     if (count($paragraf) < 2) {
         return "Konten harus berisi minimal 2 paragraf (pisahkan dengan Enter / baris baru).";

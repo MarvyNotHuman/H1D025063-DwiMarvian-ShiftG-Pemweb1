@@ -27,7 +27,7 @@ if (isset($_POST["update"])) {
 }
 ?>
 <h1>Edit Post Berita!</h1>
-<a href="index.php">Batal</a>
+<button><a href="index.php" style="color: black; text-decoration: none;">Batal</a></button>
 <?php if ($error) { ?><p style="color:red"><?php echo htmlspecialchars($error); ?></p><?php } ?>
 <form method="post">
     <p>Judul<br><input type="text" name="judul" maxlength="100" value="<?php echo htmlspecialchars($judul_val); ?>" required></p>
