@@ -23,7 +23,7 @@ CREATE TABLE IF NOT EXISTS kurir (
 
 /*contoh insert
 INSERT INTO barang VALUES
-(1, 'Gerga', 15000), (2, 'Pulpen', 5000), (3, 'Laptop', 6500000);
+(1, 'Gergaji', 15000), (2, 'Pulpen', 4000), (3, 'Laptop', 6500000);
 
 INSERT INTO pembeli VALUES
 (1, 'Muflih', '081234567801', 'Purwokerto'),
