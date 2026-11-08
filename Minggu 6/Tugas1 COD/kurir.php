@@ -49,8 +49,8 @@ $data = mysqli_query($koneksi, "SELECT * FROM kurir ORDER BY id");
     <td><?php echo $row["id"]; ?></td>
     <td><?php echo htmlspecialchars($row["nama"]); ?></td><td><?php echo htmlspecialchars($row["nomor_hp"]); ?></td>
     <td>
-        <a href="kurir.php?edit=<?php echo $row["id"]; ?>">Edit</a> |
-        <a href="kurir.php?hapus=<?php echo $row["id"]; ?>">Hapus</a>
+        <a href="kurir.php?edit=<?php echo $row["id"]; ?>" style="color: black; text-decoration: none;">Edit</a> |
+        <a href="kurir.php?hapus=<?php echo $row["id"]; ?>" style="color: black; text-decoration: none;">Hapus</a>
     </td>
 </tr>
 <?php } ?>

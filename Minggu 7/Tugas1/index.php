@@ -1,6 +1,5 @@
 <?php
 session_start();
-
 $batas = 10;
 
 if (!isset($_SESSION['username'])) {
@@ -14,9 +13,9 @@ if (time() - $_SESSION['login_time'] >= $batas) {
 }
 
 $sisa = $batas - (time() - $_SESSION['login_time']);
-
 header("Refresh: $sisa; url=logout.php?pesan=timeout");
 ?>
+
 <!DOCTYPE html>
 <html lang="id">
 
@@ -26,9 +25,10 @@ header("Refresh: $sisa; url=logout.php?pesan=timeout");
 
 <body>
     <h1>Hallo <?php echo htmlspecialchars($_SESSION['username']); ?>,</h1>
-    <h3>Selamat Datang Di Halaman Utama!</h3>
+    <h3>Selamat datang di Halaman Utama!</h3>
     <p>Anda akan otomatis keluar dalam <span id="hitung"><?php echo $sisa; ?></span> detik...</p>
-    <a href="logout.php">Logout</a>
+    <button><a href="logout.php" style="color: black; text-decoration: none;">Logout</a></button>
+
 
     <script>
         var detik = <?php echo $sisa; ?>;

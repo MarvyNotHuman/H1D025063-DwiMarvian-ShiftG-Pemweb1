@@ -4,7 +4,8 @@ session_start();
 $users = [
     "admin" => "admin123",
     "andi"  => "andi123",
-    "bunga" => "bunga321"
+    "bunga" => "bunga321",
+    "marvy" => "marvy123",
 ];
 
 if (isset($_SESSION['username'])) {
@@ -36,7 +37,7 @@ if (isset($_POST['login'])) {
 <html lang="id">
 
 <head>
-    <title>Login Tugas</title>
+    <title>Login Form</title>
 </head>
 
 <body>

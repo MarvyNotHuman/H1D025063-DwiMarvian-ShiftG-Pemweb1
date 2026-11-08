@@ -51,8 +51,8 @@ $data = mysqli_query($koneksi, "SELECT * FROM pembeli ORDER BY id");
     <td><?php echo $row["id"]; ?></td>
     <td><?php echo htmlspecialchars($row["nama"]); ?></td><td><?php echo htmlspecialchars($row["nomor_hp"]); ?></td><td><?php echo htmlspecialchars($row["alamat"]); ?></td>
     <td>
-        <a href="pembeli.php?edit=<?php echo $row["id"]; ?>">Edit</a> |
-        <a href="pembeli.php?hapus=<?php echo $row["id"]; ?>">Hapus</a>
+        <a href="pembeli.php?edit=<?php echo $row["id"]; ?>" style="color: black; text-decoration: none;">Edit</a> |
+        <a href="pembeli.php?hapus=<?php echo $row["id"]; ?>" style="color: black; text-decoration: none;">Hapus</a>
     </td>
 </tr>
 <?php } ?>
